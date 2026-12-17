@@ -15,6 +15,7 @@ window.PORTFOLIO = {
   projects: [],
   showcase: {
     videos: [
+      {title:'Atlantis Super — Bin Bulaye Mehmaan (spec ad)',meta:'Urdu · 31 sec · 9:16',src:'assets/work/atlantis.mp4',poster:'assets/work/atlantis-poster.jpg'},
       {title:'MAITU 13% OD — herbicide ad',meta:'Urdu · 28 sec · 9:16',src:'assets/work/maitu.mp4',poster:'assets/work/maitu-poster.jpg'},
       {title:'CropCast brand film',meta:'CropCast · Urdu voice-over · 60 sec',src:'assets/work/cropcast.mp4',poster:'assets/work/cropcast-poster.jpg',wide:true},
       {title:'Wheat care plan — 8 products',meta:'Urdu · 4:5',src:'assets/work/wheat.mp4',poster:'assets/work/wheat-poster.jpg'},
