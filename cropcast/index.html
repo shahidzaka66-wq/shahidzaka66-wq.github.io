@@ -83,7 +83,7 @@ header .btn{margin-left:auto;min-height:40px;padding:0 16px;font-size:14px}
   <video class="bgv" src="../assets/work/maitu-loop.mp4" autoplay muted loop playsinline aria-hidden="true"></video>
   <div class="wrapb g">
     <div>
-      <span class="tag"><b>NEW</b> FEATURED FILM · SOLUM AG</span>
+      <span class="tag"><b>NEW</b> FEATURED FILM</span>
       <h2 class="display">MAITU 13% OD</h2>
       <p class="sub">Two weeds laugh at every spray — until MAITU arrives. A character-led Urdu ad for a wheat grass-weed herbicide, made fully with AI.</p>
       <div class="meta"><span>New launch</span><span>28 sec</span><span>Urdu</span><span>9:16 Reels</span></div>
@@ -295,13 +295,13 @@ const W='../assets/work/';
 const md=$('md'),mh=$('mh');
 function open(kind,src,poster,cap){hero.pause();mh.replaceChildren();let el;if(kind==='v'){el=document.createElement('video');el.src=src;el.poster=poster;el.controls=true;el.playsInline=true;el.autoplay=true}else{el=document.createElement('img');el.src=src;el.alt=cap}mh.append(el);$('mc').textContent=cap;try{md.showModal()}catch(e){md.setAttribute('open','')}}
 md.querySelector('.x').onclick=()=>md.close();md.addEventListener('click',e=>{if(e.target===md)md.close()});md.addEventListener('close',()=>{mh.replaceChildren();if(heroVis)hero.play().catch(()=>{})});
-$('playMain').onclick=()=>open('v',W+'maitu.mp4',W+'maitu-poster.jpg','MAITU 13% OD — SOLUM AG · Urdu · 28 sec');
+$('playMain').onclick=()=>open('v',W+'maitu.mp4',W+'maitu-poster.jpg','MAITU 13% OD — Urdu · 28 sec');
 let heroVis=true;try{new IntersectionObserver(es=>{heroVis=es[0].isIntersecting;if(heroVis&&!md.open)hero.play().catch(()=>{});else hero.pause()},{threshold:.25}).observe(hero)}catch(e){}
 /* rows */
-const films=[['MAITU 13% OD','SOLUM AG · Urdu · 9:16','maitu','v9','NEW'],['CropCast brand film','CropCast · Urdu · 60 sec','cropcast','w'],['Wheat care plan','SOLUM AG · 8 products','wheat'],['MR-BIO ad','SOLUM AG · Urdu voice-over','mrbio-ad'],['Sulphur yield ad','SOLUM AG · Urdu voice-over','sulphur'],['Franchise shop products','SOLUM AG · 3D shop','franchise'],['MR-BIO — short','SOLUM AG · 10 sec','mrbio-plan'],['Green Deal ad','SOLUM AG · 16:9','greendeal-ad','w']];
+const films=[['MAITU 13% OD','Urdu · 9:16','maitu','v9','NEW'],['CropCast brand film','CropCast · Urdu · 60 sec','cropcast','w'],['Wheat care plan','Urdu · 8 products','wheat'],['MR-BIO ad','Urdu voice-over','mrbio-ad'],['Sulphur yield ad','Urdu voice-over','sulphur'],['Franchise shop products','3D shop','franchise'],['MR-BIO — short','10 sec','mrbio-plan'],['Green Deal ad','16:9','greendeal-ad','w']];
 const prod=[['MR-BIO','Soil conditioner','mrbio'],['MR-BIO — strong roots','Urdu product ad','mrbio-roots'],['MR-BIO Max 20 L','Liquid product ad','mrbio-max'],['SoLUltra 25% OD','Wheat weed control','solultra'],['Solfit 20% WG','Character ad','solfit'],['Green Deal','Micronutrients','greendeal'],['Weed Out 48% SC','Herbicide launch','weedout'],['MR-BIO spotlight','Benefits post','mrbio-spot']];
 const social=[['World Soil Day','Event post','soilday'],['Jumma Mubarak','Friday post','friday'],['Jumma Mubarak — minimal','Friday post','jumma'],['Welcome post','Page launch','welcome'],['Hiring poster','Area Managers','hiring']];
-const brand=[['SOLUM AG franchise shop','3D shop concept','shop','w'],['SOLUM AG page cover','Facebook cover','solcover','w fit'],['CropCast page cover','Own brand','cropcast-cover','w fit'],['SOLUM AG logo','Brand identity','sollogo','fit'],['CropCast logo','Own brand','cropcast-logo','fit']];
+const brand=[['Franchise shop','3D shop concept','shop','w'],['CropCast page cover','Own brand','cropcast-cover','w fit'],['CropCast logo','Own brand','cropcast-logo','fit']];
 function tile(t,isVid){const b=document.createElement('button');b.type='button';b.className='tile '+(t[3]||'');b.setAttribute('aria-label',(isVid?'Play ':'Open ')+t[0]);
  const i=document.createElement('img');i.loading='lazy';i.alt=isVid?'':t[0];i.src=W+t[2]+(isVid?'-poster.jpg':'.jpg');b.append(i);
  if(t[4]){const s=document.createElement('span');s.className='badge';s.textContent=t[4];b.append(s)}
