@@ -27,6 +27,7 @@ window.PORTFOLIO = {
     ],
     gallery: [
       {name:'Product ads',items:[
+        {title:'Bayer Ambition (spec ad)',meta:'3D wheat micronutrient ad',src:'assets/work/bayer-ambition.jpg'},
         {title:'MR-BIO',meta:'Soil conditioner ad',src:'assets/work/mrbio.jpg'},
         {title:'SoLUltra 25% OD',meta:'Wheat weed control',src:'assets/work/solultra.jpg'},
         {title:'Solfit 20% WG',meta:'Character ad',src:'assets/work/solfit.jpg'},
