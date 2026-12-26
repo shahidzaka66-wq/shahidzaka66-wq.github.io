@@ -15,6 +15,7 @@ window.PORTFOLIO = {
   projects: [],
   showcase: {
     videos: [
+      {title:'Agrimax — Green Chilli E (seed ad)',meta:'Urdu · 35 sec · 16:9',src:'assets/work/agrimax-chilli.mp4',poster:'assets/work/agrimax-chilli-poster.jpg',wide:true},
       {title:'Atlantis Super — Bin Bulaye Mehmaan (spec ad)',meta:'Urdu · 31 sec · 9:16',src:'assets/work/atlantis.mp4',poster:'assets/work/atlantis-poster.jpg'},
       {title:'FertiPlus — organic fertilizer reel (spec ad)',meta:'Cinematic · 31 sec · 9:16',src:'assets/work/fertiplus.mp4',poster:'assets/work/fertiplus-poster.jpg'},
       {title:'MAITU 13% OD — herbicide ad',meta:'Urdu · 28 sec · 9:16',src:'assets/work/maitu.mp4',poster:'assets/work/maitu-poster.jpg'},
@@ -27,6 +28,7 @@ window.PORTFOLIO = {
     ],
     gallery: [
       {name:'Product ads',items:[
+        {title:'Agrimax — Green Chilli E',meta:'Urdu hybrid seed ad',src:'assets/work/agrimax-chilli-flyer.jpg'},
         {title:'Bayer Ambition (spec ad)',meta:'3D wheat micronutrient ad',src:'assets/work/bayer-ambition.jpg'},
         {title:'MR-BIO',meta:'Soil conditioner ad',src:'assets/work/mrbio.jpg'},
         {title:'SoLUltra 25% OD',meta:'Wheat weed control',src:'assets/work/solultra.jpg'},
