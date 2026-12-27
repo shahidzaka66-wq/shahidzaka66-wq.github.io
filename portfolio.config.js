@@ -16,6 +16,7 @@ window.PORTFOLIO = {
   showcase: {
     videos: [
       {title:'Agrimax — Green Chilli E (seed ad)',meta:'Urdu · 35 sec · 16:9',src:'assets/work/agrimax-chilli.mp4',poster:'assets/work/agrimax-chilli-poster.jpg',wide:true},
+      {title:'Bayer Ambition — 3D product film (spec ad)',meta:'Urdu voice-over · 20 sec · 9:16',src:'assets/work/bayer-ambition-3d.mp4',poster:'assets/work/bayer-ambition-3d-poster.jpg'},
       {title:'Atlantis Super — Bin Bulaye Mehmaan (spec ad)',meta:'Urdu · 31 sec · 9:16',src:'assets/work/atlantis.mp4',poster:'assets/work/atlantis-poster.jpg'},
       {title:'FertiPlus — organic fertilizer reel (spec ad)',meta:'Cinematic · 31 sec · 9:16',src:'assets/work/fertiplus.mp4',poster:'assets/work/fertiplus-poster.jpg'},
       {title:'MAITU 13% OD — herbicide ad',meta:'Urdu · 28 sec · 9:16',src:'assets/work/maitu.mp4',poster:'assets/work/maitu-poster.jpg'},
